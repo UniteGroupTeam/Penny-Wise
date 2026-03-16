@@ -1,0 +1,17 @@
+{
+  "name": "PennyWise",
+  "short_name": "PennyWise",
+  "description": "App de finanzas para adolescentes con estilo Material You.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fdfdf5",
+  "theme_color": "#386a20",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

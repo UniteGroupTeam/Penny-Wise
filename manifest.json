@@ -1,7 +1,7 @@
 {
   "name": "PennyWise",
   "short_name": "PennyWise",
-  "description": "App de finanzas para adolescentes con estilo Material You.",
+  "description": "Tu gestor de fortuna personal y metas millonarias.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#fdfdf5",

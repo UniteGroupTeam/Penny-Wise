@@ -18,6 +18,13 @@ const TIPS = [
 const EMPTY_TIP = "Establece tu primer objetivo para empezar a construir tu fortuna. 📈";
 
 window.addEventListener('load', () => {
+    // Service Worker Registration
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./sw.js')
+            .then(() => console.log("PennyWise SW: Invertido con éxito."))
+            .catch(err => console.error("SW Bug:", err));
+    }
+    
     initTheme();
     setupDisplayMode();
     render();
@@ -57,6 +64,9 @@ function handleInstallLogic() {
                 }
                 deferredPrompt = null;
             });
+        } else {
+            // Error handling/Fallback: If prompt is not available (Safari/Chrome before prompt)
+            alert("Para instalar en iPhone: Toca el icono de Compartir y selecciona 'Añadir a pantalla de inicio'.\n\nEn Android: Toca el botón de tres puntos y 'Instalar Aplicación'.");
         }
     };
 
